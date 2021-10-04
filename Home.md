@@ -1,2 +1,3 @@
 Welcome to the Electronic-Braille-Pad wiki!
-![Braille Pad](https://mail.google.com/mail/u/0?ui=2&ik=3261f73c09&attid=0.1&permmsgid=msg-f:1599067768371435101&th=163107a9c18e565d&view=att&disp=safe&realattid=1631079d0401b8afe6e4)
+
+![](https://drive.google.com/drive/my-drive)
